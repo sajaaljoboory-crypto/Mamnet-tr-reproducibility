@@ -2,7 +2,7 @@
 
 This release contains the analysis and modelling entry points for the MAMNET-TR
 study. It is intended to support reproducibility without distributing the
-private MAMNET-TR examinations, VinDr-Mammo images, trained checkpoints, or
+private MAMNET-TR examinations, VinDr-Mammo images, or
 generated result files.
 
 ## Included code
@@ -15,7 +15,7 @@ generated result files.
   locked-test evaluation.
 
 The scripts preserve the study's StudyId-level partitioning and do not include
-patient data or model weights.
+patient data. The trained checkpoints are available in the v1.0.0 GitHub Release asset.
 
 ## Data and checkpoints
 
