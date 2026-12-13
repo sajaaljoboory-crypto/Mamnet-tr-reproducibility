@@ -1,0 +1,11 @@
+numpy
+pandas
+Pillow
+opencv-python
+matplotlib
+scikit-image
+scikit-learn
+h5py
+torch
+torchvision
+torch-geometric

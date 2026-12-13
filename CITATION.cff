@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "MAMNET-TR reproducibility code"
+message: "If you use this code, please cite the associated MAMNET-TR manuscript."
+type: software
+authors:
+  - family-names: Hashim
+    given-names: Saja Murtadha
+  - family-names: Kutucu
+    given-names: Hakan
+license: "NOASSERTION"
+version: "1.0.0"

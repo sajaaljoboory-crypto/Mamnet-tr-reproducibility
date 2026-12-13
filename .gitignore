@@ -1,0 +1,23 @@
+# Private data and model artifacts
+vindr_data/
+Mammo_tr.csv
+Mammo_tr_images/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Generated results and caches
+output/
+results/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.cache/
+
+# Local editor/system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
